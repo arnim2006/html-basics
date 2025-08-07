@@ -1,0 +1,24 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.colorFont{
+    color:blue;
+text-align: center;
+font-weight: bolder;
+}
+
+h2{
+    margin: 10px;         
+    /* margin means particular element ka left , upper , right and neeche se distance utna ho jaata hai  */
+    padding: 10px;
+    /* padding means jo mera poora ka poora background colour hai uske andar left , right , top and bottom pe utne gap aajate hai , toh basicallly idhar inner m kaam ho raha hai  */
+    background-color: aqua;
+
+}

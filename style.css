@@ -1,0 +1,74 @@
+*{
+    margin: 0%;
+    padding:0%;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+/* ye upper wala part poora hamesha likhna hai , its just like a boilerplate of css */
+
+
+
+
+/* h1{
+    margin:0%;
+} */
+
+/* h1{
+    height: 50%      ..... it will cover the 50% of the area bounded by its parent ,i.e, body  , so here body convers the whole page so it will cover the half of the page as height 
+} */
+
+h2{
+
+    width:50%;
+    color:blue;
+      text-align:center;   /* ye apne width ke andar hee centre align ho jayega , ye screen ke centre pe align nahi hoga  */ 
+     font-size: x-large;
+     font-family: 'Gill Sans';
+     background-color: rgb(199, 32, 130)
+}
+body{
+    border-color: black;
+    /* display: flex;                    it will just make the things horizontle to each other  */
+     /* align-items: center;  it will align items in perspective of height */
+     /* justify-content: center;  it will align items in perspective of width */
+     
+    /*without display flex , the above two work cant be done*/
+
+}
+
+/* div{
+    background-color: brown;
+    width: 50%;
+    height: 50%;
+} */
+/* yaha pe ham div ke liye style laga rahe hai , but if there were two div in the html then ye dono ko hee style kardega , lekin hamko alag alag style karna hai dono ko toh fir uske liye ek tareeka toh ye hai ki ham INLINE css use kare aur ek tareeka hai ki ham log id ka use kare , so for better flow we will use id  */
+/* jo jo property  hamko dono div m common rakhna hai usko ham alag alag id m likhne ke bajaaye ham ye div wala tareeka use kar sakte hai  */
+
+#box1{
+    background-color: rgb(255, 0, 30);
+    width: 50%;
+    height: 50%;
+    border-style: solid;
+    border-width: 3px;
+    /* border-radius: 50%;   border radius 50% will create a circle shape */
+    border-radius: 5px;
+}
+
+#box2{
+    background-color: chartreuse;
+    width: 50%;
+height: 50%;
+border-radius: 10px;
+border-width: 3px;
+border-style: solid;
+border-color: blue;
+}
+
+h1{
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 10px;
+}
